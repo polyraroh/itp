@@ -1,0 +1,69 @@
+
+\documentclass[tikz]{standalone}
+\tikzset{
+    sources/.style = {
+            draw=black,
+            fill=green,
+            circle,
+            minimum size = 0.7cm
+    },
+    destinations/.style = {
+            draw=black,
+            fill=blue,
+            circle,
+            minimum size = 0.7cm
+    },
+    arrow/.style = {
+        ->,
+        gray!50,
+    },
+    empharrow/.style = {
+    ->,
+    line width=1.2,
+    brown
+    }
+}
+\begin{document}
+\begin{tikzpicture}[yscale=-1]
+
+\node [sources] (s0) at (0,-3.6) {$S_1$};
+\node[anchor=east] at (s0.west) {60};
+\node [sources] (s1) at (0,-1.8) {$S_2$};
+\node[anchor=east] at (s1.west) {135};
+\node [sources] (s2) at (0,0.0) {$S_3$};
+\node[anchor=east] at (s2.west) {200};
+\node [destinations] (d0) at (2.5,-5.4) {$D_1$};
+\node[anchor=west] at (d0.east) {90};
+\node [destinations] (d1) at (2.5,-3.6) {$D_2$};
+\node[anchor=west] at (d1.east) {60};
+\node [destinations] (d2) at (2.5,-1.8) {$D_3$};
+\node[anchor=west] at (d2.east) {120};
+\node [destinations] (d3) at (2.5,0.0) {$D_4$};
+\node[anchor=west] at (d3.east) {50};
+\node [destinations] (d4) at (2.5,1.8) {$D_5$};
+\node[anchor=west] at (d4.east) {75};
+\draw[arrow] (s0) -- (d0);
+\draw[arrow] (s0) -- (d2);
+\draw[arrow] (s0) -- (d3);
+\draw[arrow] (s0) -- (d4);
+\draw[arrow] (s1) -- (d0);
+\draw[arrow] (s1) -- (d1);
+\draw[arrow] (s1) -- (d3);
+\draw[arrow] (s2) -- (d1);
+\draw[arrow] (s2) -- (d4);
+\draw[empharrow] (s0) -- (d1) ;
+\draw[empharrow] (s1) -- (d2) ;
+\draw[empharrow] (s1) -- (d4) ;
+\draw[empharrow] (s2) -- (d0) ;
+\draw[empharrow] (s2) -- (d2) ;
+\draw[empharrow] (s2) -- (d3) ;
+\path[empharrow] (s0) -- (d1) node[fill=white,pos=0.8,inner sep=0.5mm] {60};
+\path[empharrow] (s1) -- (d2) node[fill=white,pos=0.8,inner sep=0.5mm] {60};
+\path[empharrow] (s1) -- (d4) node[fill=white,pos=0.8,inner sep=0.5mm] {75};
+\path[empharrow] (s2) -- (d0) node[fill=white,pos=0.8,inner sep=0.5mm] {90};
+\path[empharrow] (s2) -- (d2) node[fill=white,pos=0.8,inner sep=0.5mm] {60};
+\path[empharrow] (s2) -- (d3) node[fill=white,pos=0.8,inner sep=0.5mm] {50};
+\node at(1.25,2.8) {$f(c,s,d)=10875$}
+
+\end{tikzpicture}
+\end{document}

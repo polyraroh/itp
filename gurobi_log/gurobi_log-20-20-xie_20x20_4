@@ -1,0 +1,927 @@
+
+Gurobi 12.0.1 (linux64) logging started Tue Dec 30 22:13:19 2025
+
+Set parameter LogFile to value "gurobi_log/gurobi_log-20-20-xie_20x20_4"
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.01s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+
+Root relaxation: objective 6.736000e+04, 142 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0   37 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8465.0000000 67360.0000   696%     -    0s
+     0     0 67360.0000    0   37 8465.00000 67360.0000   696%     -    0s
+H    0     2                    8600.0000000 67360.0000   683%     -    0s
+     0     2 67360.0000    0   37 8600.00000 67360.0000   683%     -    0s
+H  249    18                    8710.0000000 66960.0000   669%   5.6    0s
+H 1048    18                    8770.0000000 66960.0000   664%   3.6    0s
+H 1302    25                    8900.0000000 66960.0000   652%   3.9    0s
+H 2132    37                    9260.0000000 66960.0000   623%   3.7    0s
+H 3133   141                    9395.0000000 65250.0000   595%   3.6    0s
+ 26732  8108 51685.0000  122   54 9395.00000 62820.0000   569%   4.9    5s
+ 70294 22455 47525.0000  129   65 9395.00000 52910.0000   463%   4.9   10s
+ 115173 39277 39970.0000  198   51 9395.00000 49880.0000   431%   4.8   15s
+ 152270 51106 23835.0000  265   58 9395.00000 48585.0000   417%   4.8   20s
+H185544 62397                    9420.0000000 47500.0000   404%   4.7   23s
+ 199549 67246 infeasible  226      9420.00000 47090.0000   400%   4.7   25s
+ 250646 85207 40545.0000  171   62 9420.00000 45880.0000   387%   4.7   30s
+ 302597 102030 infeasible  273      9420.00000 44900.0000   377%   4.7   35s
+ 351574 118259 infeasible  226      9420.00000 44085.0000   368%   4.6   40s
+ 400564 133703 41430.0000  179   61 9420.00000 43375.0000   360%   4.6   45s
+ 453005 151214 30640.0000  247   47 9420.00000 42730.0000   354%   4.6   50s
+ 505224 169842 38905.0000  198   57 9420.00000 42190.0000   348%   4.6   55s
+ 552292 185744 13495.0000  326   39 9420.00000 41775.0000   343%   4.6   60s
+
+Explored 552630 nodes (2521739 simplex iterations) in 60.03 seconds (31.59 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 8: 9420 9395 9260 ... 8465
+
+Time limit reached
+Best objective 9.420000000000e+03, best bound 4.177500000000e+04, gap 343.4713%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0xe75eb18f
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+
+Gurobi 12.0.1 (linux64) logging started Wed Dec 31 00:33:37 2025
+
+Set parameter LogFile to value "gurobi_log/gurobi_log-20-20-xie_20x20_4"
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.01s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+
+Root relaxation: objective 6.736000e+04, 142 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0   37 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8465.0000000 67360.0000   696%     -    0s
+     0     0 67360.0000    0   37 8465.00000 67360.0000   696%     -    0s
+H    0     2                    8600.0000000 67360.0000   683%     -    0s
+     0     2 67360.0000    0   37 8600.00000 67360.0000   683%     -    0s
+H  249    18                    8710.0000000 66960.0000   669%   5.6    0s
+H 1048    18                    8770.0000000 66960.0000   664%   3.6    0s
+H 1302    25                    8900.0000000 66960.0000   652%   3.9    0s
+H 2132    37                    9260.0000000 66960.0000   623%   3.7    0s
+H 3133   141                    9395.0000000 65250.0000   595%   3.6    0s
+ 58082 18601 48280.0000  119   64 9395.00000 54170.0000   477%   5.0    5s
+ 132328 45654 24410.0000  289   49 9395.00000 49310.0000   425%   4.8   10s
+H185544 62397                    9420.0000000 47500.0000   404%   4.7   13s
+ 203179 68900 37940.0000  192   56 9420.00000 46880.0000   398%   4.7   15s
+ 281670 94455 39200.0000  205   53 9420.00000 45200.0000   380%   4.7   20s
+ 355644 119131 infeasible  309      9420.00000 44050.0000   368%   4.6   25s
+ 431661 143274 36270.0000  220   52 9420.00000 42980.0000   356%   4.6   30s
+ 507957 170951 infeasible  262      9420.00000 42180.0000   348%   4.6   35s
+ 573355 192524 infeasible  239      9420.00000 41600.0000   342%   4.6   40s
+ 648037 216426 infeasible  232      9420.00000 41020.0000   335%   4.5   45s
+ 710168 237447 40015.0000  180   63 9420.00000 40605.0000   331%   4.5   50s
+ 755392 250855 32710.0000  238   51 9420.00000 40335.0000   328%   4.5   55s
+ 805023 265620 38005.0000  211   48 9420.00000 40030.0000   325%   4.5   60s
+
+Explored 805344 nodes (3593462 simplex iterations) in 60.00 seconds (45.47 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 8: 9420 9395 9260 ... 8465
+
+Time limit reached
+Best objective 9.420000000000e+03, best bound 4.002500000000e+04, gap 324.8938%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0xe75eb18f
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+
+Gurobi 12.0.1 (linux64) logging started Wed Dec 31 03:59:09 2025
+
+Set parameter LogFile to value "gurobi_log/gurobi_log-20-20-xie_20x20_4"
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Set parameter Presolve to value 2
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.01s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+Root relaxation presolve removed 820 rows and 852 columns
+Root relaxation presolved: 40 rows, 430 columns, 830 nonzeros
+
+Extra simplex iterations after uncrush: 20
+
+Root relaxation: objective 6.736000e+04, 68 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0  370 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8600.0000000 67360.0000   683%     -    0s
+     0     0 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+     0     2 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+H  133    14                    8605.0000000 66710.0000   675%   4.1    0s
+H 1261    40                    8700.0000000 66710.0000   667%   2.3    0s
+H 1415    57                    8990.0000000 66710.0000   642%   2.2    0s
+H 1763    61                    9090.0000000 66710.0000   634%   2.4    0s
+H 3024   105                    9155.0000000 66710.0000   629%   2.6    0s
+H 3064   105                    9160.0000000 66710.0000   628%   2.6    0s
+H 4268   128                    9200.0000000 66530.0000   623%   2.5    0s
+H 4278   128                    9205.0000000 66530.0000   623%   2.5    0s
+H 4660   133                    9270.0000000 66530.0000   618%   2.5    0s
+H 5443   188                    9320.0000000 66530.0000   614%   2.5    0s
+H16512  3862                    9420.0000000 66530.0000   606%   2.2    1s
+ 73459 19769 65460.0000   91  306 9420.00000 66480.0000   606%   1.6    5s
+ 167574 62684 59480.0000  215  190 9420.00000 66300.0000   604%   1.5   10s
+H169779 64052                    9420.0000216 66300.0000   604%   1.4   10s
+H203993 77065                    9420.0000910 66100.0000   602%   1.4   12s
+ 246859 94388 infeasible  346      9420.00009 66010.0000   601%   1.4   15s
+ 328203 133307 61170.0000  198  204 9420.00009 65810.0000   599%   1.4   20s
+ 412234 171457 32915.0000  355   47 9420.00009 65570.0000   596%   1.4   25s
+ 501182 215543 64430.0000  102  297 9420.00009 65480.0000   595%   1.3   30s
+ 585493 253349 infeasible  174      9420.00009 65450.0000   595%   1.3   35s
+ 652916 285441 infeasible  229      9420.00009 65260.0000   593%   1.3   40s
+ 706513 306127 59940.0000  146  259 9420.00009 65190.0000   592%   1.3   45s
+ 764223 337497 52060.0000  309   99 9420.00009 65140.0000   592%   1.3   50s
+ 819767 364716 61230.0000  219  187 9420.00009 65050.0000   591%   1.3   55s
+ 874188 391311 infeasible  315      9420.00009 65000.0000   590%   1.3   60s
+
+Explored 874692 nodes (1138025 simplex iterations) in 60.00 seconds (41.38 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 10: 9420 9420 9420 ... 9090
+
+Time limit reached
+Best objective 9.420000091023e+03, best bound 6.500000000000e+04, gap 590.0212%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0x9700f3f7
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+
+Gurobi 12.0.1 (linux64) logging started Wed Dec 31 09:35:29 2025
+
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Set parameter Presolve to value 2
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.01s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+Root relaxation presolve removed 820 rows and 852 columns
+Root relaxation presolved: 40 rows, 430 columns, 830 nonzeros
+
+Extra simplex iterations after uncrush: 20
+
+Root relaxation: objective 6.736000e+04, 68 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0  370 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8600.0000000 67360.0000   683%     -    0s
+     0     0 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+     0     2 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+H  133    14                    8605.0000000 66710.0000   675%   4.1    0s
+H 1261    40                    8700.0000000 66710.0000   667%   2.3    0s
+H 1415    57                    8990.0000000 66710.0000   642%   2.2    0s
+H 1763    61                    9090.0000000 66710.0000   634%   2.4    0s
+H 3024   105                    9155.0000000 66710.0000   629%   2.6    0s
+H 3064   105                    9160.0000000 66710.0000   628%   2.6    0s
+H 4268   128                    9200.0000000 66530.0000   623%   2.5    0s
+H 4278   128                    9205.0000000 66530.0000   623%   2.5    0s
+H 4660   133                    9270.0000000 66530.0000   618%   2.5    0s
+H 5443   188                    9320.0000000 66530.0000   614%   2.5    0s
+H16512  3862                    9420.0000000 66530.0000   606%   2.2    1s
+ 64793 14560 58900.0000  242  168 9420.00000 66530.0000   606%   1.7    5s
+ 143307 50375 59830.0000  185  219 9420.00000 66300.0000   604%   1.5   10s
+H169779 64052                    9420.0000216 66300.0000   604%   1.4   11s
+H203993 77065                    9420.0000910 66100.0000   602%   1.4   13s
+ 223822 85528 infeasible  319      9420.00009 66100.0000   602%   1.4   15s
+ 278312 108794 46635.0000  323   84 9420.00009 65920.0000   600%   1.4   20s
+ 327244 133008 infeasible  149      9420.00009 65810.0000   599%   1.4   25s
+ 368522 153123 61660.0000  132  271 9420.00009 65650.0000   597%   1.4   30s
+ 409988 170517 55810.0000  284  118 9420.00009 65570.0000   596%   1.4   35s
+ 464820 194349 infeasible  252      9420.00009 65480.0000   595%   1.3   40s
+ 519077 223909 64210.0000  132  272 9420.00009 65460.0000   595%   1.3   45s
+ 576579 249147 infeasible  238      9420.00009 65460.0000   595%   1.3   50s
+ 633363 277816 infeasible  139      9420.00009 65320.0000   593%   1.3   55s
+ 686621 298277 58740.0000  251  153 9420.00009 65200.0000   592%   1.3   60s
+
+Explored 687502 nodes (904673 simplex iterations) in 60.00 seconds (32.90 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 10: 9420 9420 9420 ... 9090
+
+Time limit reached
+Best objective 9.420000091023e+03, best bound 6.520000000000e+04, gap 592.1444%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0x9700f3f7
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+Set parameter LogToConsole to value 0
+
+Gurobi 12.0.1 (linux64) logging started Wed Dec 31 09:54:27 2025
+
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Set parameter Presolve to value 2
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.01s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+Root relaxation presolve removed 820 rows and 852 columns
+Root relaxation presolved: 40 rows, 430 columns, 830 nonzeros
+
+Extra simplex iterations after uncrush: 20
+
+Root relaxation: objective 6.736000e+04, 68 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0  370 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8600.0000000 67360.0000   683%     -    0s
+     0     0 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+     0     2 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+H  133    14                    8605.0000000 66710.0000   675%   4.1    0s
+H 1261    40                    8700.0000000 66710.0000   667%   2.3    0s
+H 1415    57                    8990.0000000 66710.0000   642%   2.2    0s
+H 1763    61                    9090.0000000 66710.0000   634%   2.4    0s
+H 3024   105                    9155.0000000 66710.0000   629%   2.6    0s
+H 3064   105                    9160.0000000 66710.0000   628%   2.6    0s
+H 4268   128                    9200.0000000 66530.0000   623%   2.5    0s
+H 4278   128                    9205.0000000 66530.0000   623%   2.5    0s
+H 4660   133                    9270.0000000 66530.0000   618%   2.5    0s
+H 5443   188                    9320.0000000 66530.0000   614%   2.5    0s
+H16512  3862                    9420.0000000 66530.0000   606%   2.2    1s
+ 43697 10034 66030.0000   72  326 9420.00000 66530.0000   606%   1.9    5s
+ 107182 35248 58310.0000  199  203 9420.00000 66300.0000   604%   1.5   10s
+ 169484 64052 59220.0000  216  189 9420.00000 66300.0000   604%   1.4   15s
+H169779 64052                    9420.0000216 66300.0000   604%   1.4   15s
+H203993 77065                    9420.0000910 66100.0000   602%   1.4   17s
+ 229893 87524 infeasible   91      9420.00009 66100.0000   602%   1.4   20s
+ 285123 112394 60350.0000  229  172 9420.00009 65920.0000   600%   1.4   25s
+ 349705 144738 infeasible  165      9420.00009 65660.0000   597%   1.4   30s
+ 404198 168257 59000.0000  308  104 9420.00009 65570.0000   596%   1.4   35s
+ 465358 194851 55730.0000  289  119 9420.00009 65480.0000   595%   1.3   40s
+ 531031 227854 59110.0000  252  153 9420.00009 65460.0000   595%   1.3   45s
+ 594431 258694 56750.0000  294  116 9420.00009 65400.0000   594%   1.3   50s
+ 655650 286612 59880.0000  201  205 9420.00009 65250.0000   593%   1.3   55s
+ 715532 311957 52100.0000  298  103 9420.00009 65180.0000   592%   1.3   60s
+
+Explored 716512 nodes (939732 simplex iterations) in 60.01 seconds (34.26 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 10: 9420 9420 9420 ... 9090
+
+Time limit reached
+Best objective 9.420000091023e+03, best bound 6.518000000000e+04, gap 591.9321%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0x9700f3f7
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Set parameter Presolve to value 2
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.02s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+Root relaxation presolve removed 820 rows and 852 columns
+Root relaxation presolved: 40 rows, 430 columns, 830 nonzeros
+
+Extra simplex iterations after uncrush: 20
+
+Root relaxation: objective 6.736000e+04, 68 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0  370 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8600.0000000 67360.0000   683%     -    0s
+     0     0 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+     0     2 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+H  133    14                    8605.0000000 66710.0000   675%   4.1    0s
+H 1261    40                    8700.0000000 66710.0000   667%   2.3    0s
+H 1415    57                    8990.0000000 66710.0000   642%   2.2    0s
+H 1763    61                    9090.0000000 66710.0000   634%   2.4    0s
+H 3024   105                    9155.0000000 66710.0000   629%   2.6    0s
+H 3064   105                    9160.0000000 66710.0000   628%   2.6    0s
+H 4268   128                    9200.0000000 66530.0000   623%   2.5    0s
+H 4278   128                    9205.0000000 66530.0000   623%   2.5    0s
+H 4660   133                    9270.0000000 66530.0000   618%   2.5    0s
+H 5443   188                    9320.0000000 66530.0000   614%   2.5    0s
+H16512  3862                    9420.0000000 66530.0000   606%   2.2    2s
+ 44496 10332 60830.0000  192  206 9420.00000 66530.0000   606%   1.9    5s
+ 113069 38477 infeasible   99      9420.00000 66300.0000   604%   1.5   10s
+H169779 64052                    9420.0000216 66300.0000   604%   1.4   12s
+H203993 77065                    9420.0000910 66100.0000   602%   1.4   14s
+ 211151 80721 infeasible  120      9420.00009 66100.0000   602%   1.4   15s
+ 299214 120278 35820.0000  350   52 9420.00009 65870.0000   599%   1.4   20s
+ 393646 164509 infeasible  163      9420.00009 65630.0000   597%   1.4   25s
+ 486248 205837 51060.0000  301  112 9420.00009 65480.0000   595%   1.3   30s
+ 572368 247857 61200.0000  166  241 9420.00009 65460.0000   595%   1.3   35s
+ 663982 289718 infeasible  331      9420.00009 65250.0000   593%   1.3   40s
+ 754471 331710 58780.0000  252  152 9420.00009 65140.0000   592%   1.3   45s
+ 846302 377392 48455.0000  328   80 9420.00009 65050.0000   591%   1.3   50s
+ 924356 412900 49190.0000  337   71 9420.00009 64990.0000   590%   1.3   55s
+ 979404 435399 infeasible  199      9420.00009 64960.0000   590%   1.3   60s
+
+Explored 979670 nodes (1264816 simplex iterations) in 60.00 seconds (46.21 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 10: 9420 9420 9420 ... 9090
+
+Time limit reached
+Best objective 9.420000091023e+03, best bound 6.496000000000e+04, gap 589.5966%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0x9700f3f7
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+Set parameter LogToConsole to value 0
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 60
+Set parameter Presolve to value 2
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 40 rows, 440 columns and 800 nonzeros
+Model fingerprint: 0x2cb53d77
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+02, 3e+02]
+Presolve removed 0 rows and 40 columns
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    6.1000000e+03   2.823175e+02   0.000000e+00      0s
+      41    8.1000000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 41 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  8.100000000e+03
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+LogToConsole  0
+Presolve  2
+
+Optimize a model with 860 rows, 880 columns and 2840 nonzeros
+Model fingerprint: 0x443d98f5
+Model has 420 simple general constraints
+  420 INDICATOR
+Variable types: 460 continuous, 420 integer (420 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 3e+02]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [1e+00, 2e+02]
+  RHS range        [1e+00, 3e+02]
+  GenCon rhs range [1e+00, 2e+01]
+  GenCon coe range [1e+00, 1e+00]
+
+Warning: Completing partial solution with 420 unfixed non-continuous variables out of 420
+User MIP start produced solution with objective 8100 (0.00s)
+Loaded user MIP start with objective 8100
+
+Presolve added 0 rows and 392 columns
+Presolve time: 0.02s
+Presolved: 860 rows, 1272 columns, 3232 nonzeros
+Presolved model has 412 SOS constraint(s)
+Variable types: 860 continuous, 412 integer (412 binary)
+Root relaxation presolve removed 820 rows and 852 columns
+Root relaxation presolved: 40 rows, 430 columns, 830 nonzeros
+
+Extra simplex iterations after uncrush: 20
+
+Root relaxation: objective 6.736000e+04, 68 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 67360.0000    0  370 8100.00000 67360.0000   732%     -    0s
+H    0     0                    8600.0000000 67360.0000   683%     -    0s
+     0     0 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+     0     2 67120.0000    0  370 8600.00000 67120.0000   680%     -    0s
+H  133    14                    8605.0000000 66710.0000   675%   4.1    0s
+H 1261    40                    8700.0000000 66710.0000   667%   2.3    0s
+H 1415    57                    8990.0000000 66710.0000   642%   2.2    0s
+H 1763    61                    9090.0000000 66710.0000   634%   2.4    0s
+H 3024   105                    9155.0000000 66710.0000   629%   2.6    0s
+H 3064   105                    9160.0000000 66710.0000   628%   2.6    0s
+H 4268   128                    9200.0000000 66530.0000   623%   2.5    0s
+H 4278   128                    9205.0000000 66530.0000   623%   2.5    0s
+H 4660   133                    9270.0000000 66530.0000   618%   2.5    0s
+H 5443   188                    9320.0000000 66530.0000   614%   2.5    0s
+H16512  3862                    9420.0000000 66530.0000   606%   2.2    2s
+ 42045  9686 infeasible  328      9420.00000 66530.0000   606%   1.9    5s
+ 102577 32842 infeasible  221      9420.00000 66300.0000   604%   1.6   10s
+ 164879 61971 infeasible   77      9420.00000 66300.0000   604%   1.5   15s
+H169779 64052                    9420.0000216 66300.0000   604%   1.4   15s
+H203993 77065                    9420.0000910 66100.0000   602%   1.4   18s
+ 221896 85004 55210.0000  307   96 9420.00009 66100.0000   602%   1.4   20s
+ 275556 107132 61490.0000  118  284 9420.00009 65920.0000   600%   1.4   25s
+ 336648 138297 60750.0000  198  204 9420.00009 65770.0000   598%   1.4   30s
+ 395306 165255 infeasible  240      9420.00009 65630.0000   597%   1.4   35s
+ 454428 188550 58450.0000  251  158 9420.00009 65500.0000   595%   1.4   40s
+ 519077 223909 64210.0000  132  272 9420.00009 65460.0000   595%   1.3   45s
+ 580969 250566 infeasible  225      9420.00009 65450.0000   595%   1.3   50s
+ 644772 282739 infeasible  118      9420.00009 65310.0000   593%   1.3   55s
+ 704525 305281 infeasible  337      9420.00009 65190.0000   592%   1.3   60s
+
+Explored 704948 nodes (925663 simplex iterations) in 60.01 seconds (33.73 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 10: 9420 9420 9420 ... 9090
+
+Time limit reached
+Best objective 9.420000091023e+03, best bound 6.519000000000e+04, gap 592.0382%
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Arch Linux")
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+LogToConsole  0
+
+Optimize a model with 40 rows, 400 columns and 800 nonzeros
+Model fingerprint: 0x9700f3f7
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 2e+01]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [5e+01, 3e+02]
+Presolve time: 0.00s
+Presolved: 40 rows, 400 columns, 800 nonzeros
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    5.2400000e+03   1.515000e+03   0.000000e+00      0s
+      44    9.4200000e+03   0.000000e+00   0.000000e+00      0s
+
+Solved in 44 iterations and 0.00 seconds (0.00 work units)
+Optimal objective  9.420000000e+03
+Set parameter LogToConsole to value 0
